@@ -1,0 +1,9 @@
+ultralytics>=8.3
+opencv-python
+numpy
+pandas
+matplotlib
+psutil
+nvidia-ml-py        # pynvml untuk GPU util & VRAM
+# TensorRT: pip install tensorrt  (versi harus cocok dengan CUDA/driver kamu)
+# PyTorch: install versi CUDA dari https://pytorch.org

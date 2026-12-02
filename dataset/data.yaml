@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 25
+names: ['ABCChocoMaltCoffee', 'CaffinoOatMarieLatte', 'FresteaMarkisa350ml', 'FruitTeaBlackcurrant500ml', 'IchiOchaTehHijau350ml', 'IchiOchaTehMelati350ml', 'ItoEnGreenTea500ml', 'ItoEnJasmineGreenTea500ml', 'ItoEnRoastedGreenTea500ml', 'Kopiko78', 'KopkenMatchaEspresso', 'NuGreenTea330ml', 'NuGreenTeaLessSugar450ml', 'PointGoldenCaramel', 'Stee200ml', 'TehBotolLessSugar350ml', 'TehBotolOriginal350ml', 'TehBotolTawar350ml', 'TehGelas350ml', 'TehKotak300ml', 'TehKotakBlackcurrant300ml', 'TehKotakLeci300ml', 'TehKotakLessSugar300ml', 'TehPucuk350ml', 'TehPucukLessSugar350ml']
+
+roboflow:
+  workspace: lutpay-_
+  project: nutrition-insight
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/lutpay-_/nutrition-insight/dataset/3

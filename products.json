@@ -1,0 +1,102 @@
+{
+  "ABCChocoMaltCoffee": {
+    "name": "ABCChocoMaltCoffee",
+    "price": 10000
+  },
+  "CaffinoOatMarieLatte": {
+    "name": "CaffinoOatMarieLatte",
+    "price": 10000
+  },
+  "FresteaMarkisa350ml": {
+    "name": "FresteaMarkisa350ml",
+    "price": 10000
+  },
+  "FruitTeaBlackcurrant500ml": {
+    "name": "FruitTeaBlackcurrant500ml",
+    "price": 10000
+  },
+  "IchiOchaTehHijau350ml": {
+    "name": "IchiOchaTehHijau350ml",
+    "price": 10000
+  },
+  "IchiOchaTehMelati350ml": {
+    "name": "IchiOchaTehMelati350ml",
+    "price": 10000
+  },
+  "ItoEnGreenTea500ml": {
+    "name": "ItoEnGreenTea500ml",
+    "price": 10000
+  },
+  "ItoEnJasmineGreenTea500ml": {
+    "name": "ItoEnJasmineGreenTea500ml",
+    "price": 10000
+  },
+  "ItoEnRoastedGreenTea500ml": {
+    "name": "ItoEnRoastedGreenTea500ml",
+    "price": 10000
+  },
+  "Kopiko78": {
+    "name": "Kopiko78",
+    "price": 10000
+  },
+  "KopkenMatchaEspresso": {
+    "name": "KopkenMatchaEspresso",
+    "price": 10000
+  },
+  "NuGreenTea330ml": {
+    "name": "NuGreenTea330ml",
+    "price": 10000
+  },
+  "NuGreenTeaLessSugar450ml": {
+    "name": "NuGreenTeaLessSugar450ml",
+    "price": 10000
+  },
+  "PointGoldenCaramel": {
+    "name": "PointGoldenCaramel",
+    "price": 10000
+  },
+  "Stee200ml": {
+    "name": "Stee200ml",
+    "price": 10000
+  },
+  "TehBotolLessSugar350ml": {
+    "name": "TehBotolLessSugar350ml",
+    "price": 10000
+  },
+  "TehBotolOriginal350ml": {
+    "name": "TehBotolOriginal350ml",
+    "price": 10000
+  },
+  "TehBotolTawar350ml": {
+    "name": "TehBotolTawar350ml",
+    "price": 10000
+  },
+  "TehGelas350ml": {
+    "name": "TehGelas350ml",
+    "price": 10000
+  },
+  "TehKotak300ml": {
+    "name": "TehKotak300ml",
+    "price": 10000
+  },
+  "TehKotakBlackcurrant300ml": {
+    "name": "TehKotakBlackcurrant300ml",
+    "price": 10000
+  },
+  "TehKotakLeci300ml": {
+    "name": "TehKotakLeci300ml",
+    "price": 10000
+  },
+  "TehKotakLessSugar300ml": {
+    "name": "TehKotakLessSugar300ml",
+    "price": 10000
+  },
+  "TehPucuk350ml": {
+    "name": "TehPucuk350ml",
+    "price": 10000
+  },
+  "TehPucukLessSugar350ml": {
+    "name": "TehPucukLessSugar350ml",
+    "price": 10000
+  }
+}
